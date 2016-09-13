@@ -5,5 +5,5 @@ interpreter for this language using a Truffle framework which runs
 on top of Java VM and uses Graal compiler.  
 
 ###Quick links
-* [How to build project](https://github.com/Aspect26/TrufflePascal/wiki/How-to-compile-project)
-* [How to run a pascal code](asfdd.com)
+* [How to build project](https://github.com/Aspect26/TrufflePascal/wiki/How-to-build-project)
+* [How to run a pascal code](https://github.com/Aspect26/TrufflePascal/wiki/How-to-run-project)
