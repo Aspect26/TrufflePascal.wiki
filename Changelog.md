@@ -1,10 +1,10 @@
 ## CHANGELOG:
- * v0.85
+# v0.85
  * big internal update - created custom lexical tables and type descriptors instead of using Truffle's FrameDescriptor
  * support Type statement
  * support '' in string
  *
- * v0.8
+# v0.8
  * support readln
  * support global variables
  * support multidimensional arrays
@@ -17,7 +17,7 @@
  * break now throws ControlFlowException (instead of PascalRuntimeException) so Graal doesn't deoptimize the code
  * unit tests now use assertEquals instead of assertTrue
  * 
- * v0.7
+# v0.7
  * support arrays
  * support enums
  * added JUnit tests
