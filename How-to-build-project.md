@@ -1,5 +1,3 @@
-####Unfinished section
-
 The project contains an ant makefile in the root directory.
 The makefile contains targets: _build, clean, make, build-with-tests, tests_
 
