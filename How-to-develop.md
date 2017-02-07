@@ -1,6 +1,7 @@
 The project needs some specific settings because it uses automatic source generation. This generation is done by java annotations. This tutorial shows how to enable this source generation.
 
 **Using IntelliJ IDEA:**
+
 1. Firstly, the annotation processing must be turned on: Settings -> _Build, Execution, Deployment -> Compiler -> Annotation Processors_. Check the Enable annotation processing checkbox.
 
 1. The processors are in the truffle-dsl-processor.jar and truffle-dsl-processor-internal.jar which are included in the /lib directory which shall be in the classpath. Therefore the IntelliJ is able to get the processors automatically when choosing _Obtain processors from project classpath_ radio button. 
