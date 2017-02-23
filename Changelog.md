@@ -1,4 +1,8 @@
 ## CHANGELOG:
+
+### v0.9 (in development)
+ * support Wirth's type of definition block only
+
 ### v0.85
  * big internal update - created custom lexical tables and type descriptors instead of using Truffle's FrameDescriptor
  * support Type statement
