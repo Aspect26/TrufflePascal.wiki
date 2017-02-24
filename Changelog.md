@@ -1,6 +1,8 @@
 ## CHANGELOG:
 
 ### v0.9 (in development)
+ * support goto (maybe, in development)
+ * support reference passing (in development)
  * support Wirth's type of definition block only
 
 ### v0.85
