@@ -4,6 +4,7 @@
  * support goto (maybe, in development)
  * support reference passing
  * support sets and set operations
+ * add some missing operators (in development)
  * support Wirth's type of definition block only
 
 ### v0.85
