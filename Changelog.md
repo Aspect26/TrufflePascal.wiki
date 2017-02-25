@@ -3,6 +3,7 @@
 ### v0.9 (in development)
  * support goto (maybe, in development)
  * support reference passing
+ * support sets and set operations
  * support Wirth's type of definition block only
 
 ### v0.85
