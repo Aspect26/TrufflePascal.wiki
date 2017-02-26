@@ -8,6 +8,7 @@
  * separate parser for wirth's standard and TP standard
  * support -std option
  * support Wirth's type of definition block only
+ * bugfixes
 
 ### v0.85
  * big internal update - created custom lexical tables and type descriptors instead of using Truffle's FrameDescriptor
