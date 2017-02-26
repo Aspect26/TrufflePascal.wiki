@@ -5,6 +5,8 @@
  * support reference passing
  * support sets and set operations
  * add some missing operators (in development)
+ * separate parser for wirth's standard and TP standard
+ * support -std option
  * support Wirth's type of definition block only
 
 ### v0.85
