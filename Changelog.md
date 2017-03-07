@@ -1,9 +1,9 @@
 ## CHANGELOG:
 
 ### v0.9 (in development)
- * support goto (maybe, in development)
  * support reference passing
  * support sets and set operations
+ * support all subrange types (not only integers)
  * add some missing operators (in development)
  * separate parser for wirth's standard and TP standard
  * support -std option
