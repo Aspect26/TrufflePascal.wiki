@@ -1,9 +1,12 @@
 ## CHANGELOG:
 
-### v0.9 (in development)
+### v0.10 (in development)
+
+### v0.9 (08. 03. 2017)
  * support reference passing
  * support sets and set operations
  * support all subrange types (not only integers)
+ * support all subrange types in for loop
  * add some missing operators (in development)
  * separate parser for wirth's standard and TP standard
  * support -std option
