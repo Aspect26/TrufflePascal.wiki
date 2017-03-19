@@ -3,7 +3,7 @@
 ### v0.10 (in development)
  * support record type (except the variant part)
  * support pointers
- * support all required bultin subroutines (currently 14 of 27)
+ * support all required bultin subroutines (currently 20 of 27)
  * implement heap
 
 ### v0.9 (08. 03. 2017)
