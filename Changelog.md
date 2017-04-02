@@ -1,7 +1,7 @@
 ## CHANGELOG:
 
 ### v0.10 (in development)
- * support record type (except the variant part)
+ * support record type (except the variant part) and with statement
  * support pointers
  * support all required bultin subroutines (currently 20 of 27)
  * support program subroutines
