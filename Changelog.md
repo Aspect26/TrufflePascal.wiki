@@ -1,5 +1,7 @@
 ## CHANGELOG:
 
+### v1.0 (in development)
+
 ### v0.10 (02. 04. 2017)
  * support record type (except the variant part) and with statement
  * support pointers
