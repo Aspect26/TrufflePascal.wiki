@@ -1,9 +1,9 @@
 ## CHANGELOG:
 
-### v0.10 (in development)
+### v0.10 (02. 04. 2017)
  * support record type (except the variant part) and with statement
  * support pointers
- * support all required bultin subroutines (currently 20 of 27)
+ * support almost all required bultin subroutines
  * support program subroutines
  * implement heap
 
