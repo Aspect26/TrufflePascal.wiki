@@ -4,6 +4,7 @@
  * support record type (except the variant part)
  * support pointers
  * support all required bultin subroutines (currently 20 of 27)
+ * support program subroutines
  * implement heap
 
 ### v0.9 (08. 03. 2017)
