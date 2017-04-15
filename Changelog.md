@@ -2,6 +2,7 @@
 
 ### v1.0 (in development)
  * support goto and labels
+ * support including a unit in another unit
 
 ### v0.10 (02. 04. 2017)
  * support record type (except the variant part) and with statement
