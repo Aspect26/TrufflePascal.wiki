@@ -4,6 +4,7 @@
  * support goto and labels
  * support including a unit in another unit
  * support portion of graph unit
+ * support portion of strings unit
  * reimplement file types, eof and eol are now supported
  * support double quotes in strings
  * support reading from range types
