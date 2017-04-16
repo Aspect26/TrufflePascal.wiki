@@ -6,6 +6,7 @@
  * support portion of graph unit
  * reimplement file types, eof and eol are now supported
  * support double quotes in strings
+ * support reading from range types
 
 ### v0.10 (02. 04. 2017)
  * support record type (except the variant part) and with statement
