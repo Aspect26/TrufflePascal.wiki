@@ -1,11 +1,14 @@
 ## CHANGELOG:
 
 ### v1.0 (in development)
+ * support interop with other Truffle languages
+ * support program arguments
  * support goto and labels
  * support including a unit in another unit
  * support portion of graph unit
  * support portion of strings unit
  * reimplement file types, eof and eol are now supported
+ * support exit function
  * support double quotes in strings
  * support reading from range types
  * support subroutine forwarding in unit's implementation part
